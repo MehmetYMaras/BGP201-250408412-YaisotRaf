@@ -18,7 +18,6 @@ export default function LibraryScreen({ navigation }: Props) {
       contentContainerStyle={ui.page}
       ListHeaderComponent={
         <View style={ui.group}>
-          <Text style={ui.title}>YaisotRaf</Text>
           <Text style={ui.muted}>{games.length} oyun</Text>
           <Pressable accessibilityRole="button" style={ui.button} onPress={() => navigation.navigate('AddGame')}>
             <Text style={ui.buttonText}>Oyun Ekle</Text>

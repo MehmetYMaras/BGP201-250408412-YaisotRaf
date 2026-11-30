@@ -8,3 +8,7 @@ export type GameDraft = {
 };
 
 export type Game = GameDraft & { id: string };
+
+export type DiscoverGame = { id: string; title: string; rank: number };
+
+export type SteamAppSearchResult = { appid: string; name: string };

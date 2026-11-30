@@ -41,8 +41,8 @@ function WishlistIcon({ color, size }: IconProps) {
 
 export default function TabNavigator() {
   return (
-    <Tab.Navigator initialRouteName="Library">
-      <Tab.Screen name="Library" component={LibraryScreen} options={{ tabBarIcon: props => <LibraryIcon {...props} />, title: 'Kütüphanem' }} />
+    <Tab.Navigator initialRouteName="Library" screenOptions={{ headerTitleAlign: 'left' }}>
+      <Tab.Screen name="Library" component={LibraryScreen} options={{ tabBarIcon: props => <LibraryIcon {...props} />, title: 'Kütüphanem', headerTitle: 'YaisotRaf' }} />
       <Tab.Screen name="Discover" component={DiscoverScreen} options={{ tabBarIcon: props => <SearchIcon {...props} />, title: 'Keşfet' }} />
       <Tab.Screen name="Wishlist" component={WishlistScreen} options={{ tabBarIcon: props => <WishlistIcon {...props} />, title: 'İstek Listem' }} />
     </Tab.Navigator>
